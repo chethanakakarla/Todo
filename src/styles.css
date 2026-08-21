@@ -1,0 +1,127 @@
+/* Main background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* Todo container */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+.container::before {
+    content: "✨ My Todo List";
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #4b3f72;
+    margin-bottom: 25px;
+}
+
+/* Input */
+#data {
+    height: 50px;
+    border: 2px solid #ddd;
+    border-radius: 12px 0 0 12px;
+    padding: 0 15px;
+    font-size: 16px;
+    box-shadow: none;
+}
+
+#data:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+}
+
+/* Add button */
+.input-group .btn {
+    border: none;
+   
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-weight: bold;
+    padding: 0 25px;
+    transition: 0.3s;
+}
+
+.input-group .btn:hover {
+    transform: scale(1.05);
+}
+
+/* Todo list */
+.list-group {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Individual todo */
+.list-group-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    border-bottom: 1px solid #eee;
+    padding: 16px 18px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.list-group-item:hover {
+    background: #f5f3ff;
+    transform: translateX(5px);
+}
+
+/* Task text */
+.list-group-item p {
+    margin: 0;
+    font-size: 17px;
+    color: #333;
+}
+
+/* Delete button */
+.list-group-item button {
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.list-group-item button:hover {
+    background: #d90429;
+    transform: scale(1.08);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 90% !important;
+        padding: 20px;
+    }
+
+    .container::before {
+        font-size: 24px;
+    }
+
+    .list-group-item p {
+        font-size: 15px;
+    }
+}
+#text{
+     height:40px;
+    width:600px;
+}
+#but{
+     height:50px;
+    width:100px;
+
+}

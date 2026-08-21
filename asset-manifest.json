@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Todo/static/css/main.a2def547.css",
+    "main.js": "/Todo/static/js/main.9e922232.js",
+    "index.html": "/Todo/index.html",
+    "main.a2def547.css.map": "/Todo/static/css/main.a2def547.css.map",
+    "main.9e922232.js.map": "/Todo/static/js/main.9e922232.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a2def547.css",
+    "static/js/main.9e922232.js"
+  ]
+}
